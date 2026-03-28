@@ -57,7 +57,7 @@ const banner2 = {
     init() {
         // 给每个img加上图片路径
         this.imgs.forEach((item, index) => {
-            item.src = `./CAT一轮考核/image/2${index + 1}.jpg`
+            item.src = `./image/2${index + 1}.jpg`
         })
         // 给左右箭头添加点击事件
         this.left.addEventListener('click', () => {

@@ -1,6 +1,6 @@
 const section4 = {
     init() {
-        this.img.src = '/CAT一轮考核/image/1.png';
+        this.img.src = '/image/1.png';
         this.blindTextEvent();
         this.blindDotEvent(this.changeDot);
     },

@@ -1,16 +1,16 @@
 const section8 = {
 
-    folderPath: './CAT一轮考核/image',
+    folderPath: './image',
     imagePaths: [
-        'CAT一轮考核\\image\\Pale-Blue-600x600.png',
-        'CAT一轮考核\\image\\SixtySix-Magazine-600x600.png',
-        'CAT一轮考核\\image\\Stir-revised-600x600.png',
-        'CAT一轮考核\\image\\Studio_Magazine-2021-600x600.png',
-        'CAT一轮考核\\image\\trinityBIA_Sponors-Logos600x600.png',
-        'CAT一轮考核\\image\\Umbra_Sponors-Logos600x600.png',
-        'CAT一轮考核\\image\\Union600x600.png',
-        'CAT一轮考核\\image\\YabuPushelberg-YP-Sponors-Logos600x600.png',
-        'CAT一轮考核\\image\\YongeStClair600x600.png'
+        'image\\Pale-Blue-600x600.png',
+        'image\\SixtySix-Magazine-600x600.png',
+        'image\\Stir-revised-600x600.png',
+        'image\\Studio_Magazine-2021-600x600.png',
+        'image\\trinityBIA_Sponors-Logos600x600.png',
+        'image\\Umbra_Sponors-Logos600x600.png',
+        'image\\Union600x600.png',
+        'image\\YabuPushelberg-YP-Sponors-Logos600x600.png',
+        'image\\YongeStClair600x600.png'
     ],
     ul: find('.section8 .container'),
     ulScrollWidth: null,

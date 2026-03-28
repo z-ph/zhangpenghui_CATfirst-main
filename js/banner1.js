@@ -2,7 +2,7 @@
 const find = (a) => { return document.querySelector(a) }
 const findAll = (a) => { return document.querySelectorAll(a) }
 // 定义一些常量，方便代码书写
-const preUrl = '../CAT一轮考核/image/'
+const preUrl = '../image/'
 const imgsUrl = ['1.png', '2.png', '3.jpg', '4.jpg', '5.jpg']
 // 定义一个对象，用于管理轮播图逻辑和数据
 const banner = {
