@@ -3,18 +3,25 @@
 */
 .section2>.container {
     display: flex;
-    margin: 160px 0;
+    margin: 80px 0;
     padding: 0 60px;
     height: 778px;
 }
 
 .section-title {
     flex: 0 0 280px;
+    padding-right: 20px;
 }
-@media (max-height:1025px) {
+@media (max-width:1025px) {
     .section-title{
         flex:0;
         margin-bottom: 20px;
+    }
+    .section2>.container {
+        display: flex;
+        margin: 80px 0;
+        padding:0 24px;
+        height: 778px;
     }
 }
 
@@ -47,22 +54,43 @@
 }
 
 .section2 .section-banner {
+    --section2-gap: 40px;
+    --section2-card-width: min(428px, calc((100% - var(--section2-gap)) / 1.5));
     flex-grow: 1;
     overflow: hidden;
     position: relative;
     /* aspect-ratio:36/25; */
 }
 
+.section2 .section-banner .banner-container {
+    width: 100%;
+}
+
 .section2 .section-banner .imgs {
     display: flex;
-    gap: 40px;
+    align-items: flex-start;
+    gap: var(--section2-gap);
     transition: transform 1s;
 }
 
-.section2 .section-banner .imgs .img-container2 img {
-    width: 428px;
-    height: 642px;
+.section2 .section-banner .img-container2 {
+    position: relative;
+    flex: 0 0 var(--section2-card-width);
+    width: var(--section2-card-width);
+    max-width: 100%;
+}
+
+.section2 .section-banner .imgs .img-container2 .img {
+    width: 100%;
+    aspect-ratio: 428 / 642;
     margin-bottom: 16px;
+}
+
+.section2 .section-banner .imgs .img-container2 img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 .section2 .section-banner .left,
@@ -95,10 +123,6 @@
 .section2 .section-banner .left:hover,
 .section2 .section-banner .right:hover {
     background-color: rgba(0 0 0 / 24%);
-}
-
-.section2 .section-banner .img-container2 {
-    position: relative;
 }
 
 .more.img {
@@ -180,11 +204,11 @@
 }
 
 .imgs .img-container2 .description {
-    width: 428px;
-    height: 642px;
-    margin-bottom: 16px;
     position: absolute;
     top: 0;
+    left: 0;
+    width: 100%;
+    aspect-ratio: 428 / 642;
     opacity: 0;
 }
 
@@ -202,7 +226,27 @@
 @media (max-width:1025px) {
 
     /* 宽度小于1025px时，将第二轮播图部分改为竖向排列 */
-    .section2 .container {
+    .section2>.container {
         flex-direction: column;
+        padding: 0 24px;
+        height: auto;
+    }
+
+    .section2 .section-banner {
+        --section2-gap: 24px;
+    }
+}
+
+@media (max-width:600px) {
+    .section2>.container {
+        padding: 0 16px;
+    }
+
+    .section2 .section-banner {
+        --section2-gap: 16px;
+    }
+
+    .imgs .img-container2 .description .text {
+        margin: 24px 12px;
     }
 }

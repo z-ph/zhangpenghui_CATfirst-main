@@ -10,7 +10,7 @@
 
 .main {
     width: 100%;
-    margin-top: 136px;
+    margin-top: var(--header-height, 136px);
 
 }
 
@@ -149,5 +149,4 @@
 .main .section1:hover .right {
     opacity: 1;
 }
-
 
